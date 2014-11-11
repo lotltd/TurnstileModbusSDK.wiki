@@ -4,11 +4,17 @@ unit [uController](https://github.com/lotltd/TurnstileModbusSDK/blob/master/sour
 
 **TController**
 
-function GetAntiPanicState(Addr: byte; var Value: word): TModbusError;
+Получение состояния антипаники на турникете
 
-function GetEnterCard(Addr: byte; var IsNew: boolean; var CardNum: TAr; var Count: byte): TModbusError;
+function **GetAntiPanicState**(Addr: byte; var Value: word): TModbusError;
 
-function GetExitCard(Addr: byte; var IsNew: boolean; var CardNum: TAr; var Count: byte): TModbusError;
+Получение кода носителя (карты или штрихкода), поднесенного на входной считыватель турникета
+
+function **GetEnterCard**(Addr: byte; var IsNew: boolean; var CardNum: TAr; var Count: byte): TModbusError;
+
+Получение кода носителя (карты или штрихкода), поднесенного на выходной считыватель турникета
+
+function **GetExitCard**(Addr: byte; var IsNew: boolean; var CardNum: TAr; var Count: byte): TModbusError;
 
 function GetEnter(Addr: byte; var Value: word): TModbusError;
 
