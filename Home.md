@@ -9,3 +9,5 @@ In folder [**source**](https://github.com/lotltd/TurnstileModbusSDK/tree/master/
 * Common functions intended for connect to our devices [uCommonDevice](https://github.com/lotltd/TurnstileModbusSDK/blob/master/source/uCommonDevice.pas)
 * Modbus connection class [uModbus](https://github.com/lotltd/TurnstileModbusSDK/blob/master/source/uModbus.pas)
 
+
+Class **TController** description [here](https://github.com/lotltd/TurnstileModbusSDK/wiki/Turnstile-controller)
