@@ -1,6 +1,6 @@
 #Turnstile controller class **TController**
 
-unit [uController](https://github.com/lotltd/TurnstileModbusSDK/blob/master/source/uController.pas)
+unit [uController](https://github.com/lotltd/TurnstileModbusSDK/blob/master/TurnstileDelphi/source/uController.pas)
 
 **TController**
 
