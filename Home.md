@@ -1,6 +1,6 @@
 SDK for [lotgroup](http://www.lotgroup.eu) turnstiles.
 
-Our turnstile's catalog [here](http://www.lotgroup.eu/en/index/catalog/)
+Our turnstile's catalog [here](http://old.lotgroup.eu/ru/index/catalog/)
 
 In folder [**doc**](https://github.com/lotltd/TurnstileModbusSDK/tree/master/doc) there are documentation for our turnstile's protocol
 
